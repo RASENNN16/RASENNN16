@@ -33,4 +33,4 @@ BNSP Certified Junior Network Administrator focused on IT infrastructure: LAN in
 
 - LinkedIn: https://www.linkedin.com/in/alif-kumara-rasendriya-b78b06389/
 - Instagram: https://www.instagram.com/rasennn16/
-- Portfolio: https://porto-rho.vercel.app
+- Portfolio: https://portfolio-linux-eta.vercel.app/
