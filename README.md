@@ -18,7 +18,7 @@ BNSP Certified Junior Network Administrator focused on IT infrastructure: LAN in
 
 ## Featured projects
 
-- **Computer Lab Installation** — assembly, cable management, and setup for 30+ lab PCs
+- **Computer Lab Installation** — assembly, cable management, and setup for 35+ lab PCs
 - **Local Linux Server Setup** — Debian server for local web and storage services
 - **CCTV Installation & Mapping** — camera deployment integrated with DVR/NVR monitoring
 - **Server Virtualization** — multiple OS instances with Proxmox, Debian, and Windows Server
